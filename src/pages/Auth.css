@@ -1,0 +1,93 @@
+:root{
+  --auth-bg: linear-gradient(90deg,#f2fbff,#f7faff);
+  --surface: #ffffff;
+  --primary: #3860ff;
+  --muted: #586173;
+  --accent: #6bd4ff;
+  --card-shadow: 0 12px 30px rgba(33,53,71,0.06);
+}
+
+.auth-container {
+  max-width: 520px;
+  margin: 48px auto;
+  padding: 32px;
+  background-color: var(--surface);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+  text-align: center;
+}
+.auth-root { background: var(--auth-bg); min-height:100vh; padding:36px 12px; }
+.auth-container h1 {
+  font-size: 26px;
+  color:var(--primary);
+  margin-bottom:6px;
+}
+.auth-container p {
+  font-size: 14px;
+  color:var(--muted);
+  margin-bottom: 22px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-form input,
+.auth-form select {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: 1px solid rgba(33,53,71,0.08);
+  border-radius: 10px;
+  transition: box-shadow 0.12s, border-color 0.12s;
+  background: transparent; /* transparent input background as requested */
+  color: #213547; /* ensure readable text color on light/dark themes */
+}
+
+.auth-form input:focus,
+.auth-form select:focus{
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 6px 18px rgba(56,96,255,0.12);
+}
+
+.auth-form input::placeholder,
+.auth-form select::placeholder{ color: rgba(33,53,71,0.45); }
+
+.auth-form .primary-btn {
+  background: linear-gradient(90deg,var(--primary),#67a7ff);
+  color: white;
+  padding: 12px 14px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight:700;
+  box-shadow: 0 10px 26px rgba(56,96,255,0.12);
+}
+
+.auth-form .primary-btn:hover{ transform: translateY(-2px); }
+
+.auth-form .secondary-btn{ background: transparent; border: 1px solid rgba(33,53,71,0.08); color:var(--muted); padding: 10px 12px; border-radius: 10px; cursor:pointer; }
+
+.auth-form .secondary-btn:hover{ background: rgba(56,96,255,0.04); }
+
+.form-error{ background: #ffecec; color: #9b2a2a; padding:8px 12px; border-radius:8px; margin-bottom:8px; border:1px solid rgba(155,42,42,0.08); }
+
+.demo-accounts {
+  margin-top: 30px;
+  text-align: left;
+  font-size: 13px;
+  background-color: #f6fbff;
+  padding: 12px;
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  color:var(--muted);
+}
+
+/* responsive */
+@media (max-width:560px){
+  .auth-container{ margin:20px 12px; padding:22px; }
+  .auth-container h1{ font-size:20px }
+}
